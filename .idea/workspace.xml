@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="317e3598-f202-4347-90a5-fd8800022fff" name="Changes" comment="primero" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "samfab550"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/samfab550/relatos-admin.git",
+    "accountId": "2c4f7c66-c677-44b8-8620-01a01fb4ec79"
+  }
+}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000000267288" />
+      <entry key="S5" value="1.0001547514377576" />
+      <entry key="S10" value="1.0278595947146147" />
+      <entry key="S30" value="2.0574417029441276" />
+      <entry key="S60" value="4.618007922792403" />
+      <entry key="M2" value="9.731069182439287" />
+      <entry key="M5" value="22.5370738204747" />
+      <entry key="M10" value="38.70395784082905" />
+      <entry key="M15" value="51.15599594090159" />
+      <entry key="M30" value="75.1485009442599" />
+      <entry key="H1" value="96.64005708434885" />
+      <entry key="H2" value="111.70420599617366" />
+      <entry key="H4" value="120.73939591520148" />
+      <entry key="D1" value="129.19644774433226" />
+      <entry key="W1" value="130.73994246296718" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="1.7516842836513241E-240" />
+      <entry key="S2" value="1.1504399601088326E-60" />
+      <entry key="S5" value="1.0576587906278837E-24" />
+      <entry key="S10" value="1.0284253938073893E-12" />
+      <entry key="S30" value="1.0093867446031476E-4" />
+      <entry key="S60" value="0.01004682409820709" />
+      <entry key="M2" value="0.10023384706877753" />
+      <entry key="M5" value="0.3984792944151268" />
+      <entry key="M10" value="0.6312521638894613" />
+      <entry key="M15" value="0.7358713927475431" />
+      <entry key="M30" value="0.8578294660056526" />
+      <entry key="H1" value="0.9261908367100449" />
+      <entry key="H2" value="0.962388090486393" />
+      <entry key="H4" value="0.9810138074901866" />
+      <entry key="D1" value="0.9968103071466082" />
+      <entry key="W1" value="0.9995437054530292" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9526379980439373" />
+      <entry key="MS500" value="0.9903428719330246" />
+      <entry key="S2" value="0.9975769252910852" />
+      <entry key="S5" value="0.9991845889639795" />
+      <entry key="S10" value="1.027354059687497" />
+      <entry key="S30" value="2.0570832889376445" />
+      <entry key="S60" value="4.625764590382649" />
+      <entry key="M2" value="9.82194734383909" />
+      <entry key="M5" value="22.920934336119537" />
+      <entry key="M10" value="39.32354981739478" />
+      <entry key="M15" value="51.88273629811714" />
+      <entry key="M30" value="76.00092107962601" />
+      <entry key="H1" value="97.56328318802741" />
+      <entry key="H2" value="112.66503723582166" />
+      <entry key="H4" value="121.7196111299022" />
+      <entry key="D1" value="130.19312199711342" />
+      <entry key="W1" value="131.7394666574999" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "customColor": "",
+  "associatedIndex": 3
+}]]></component>
+  <component name="ProjectId" id="3NbOSygRZZNij2yVsqneKMQyDV9" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "master",
+    "javascript.preferred.runtime.type.id": "node",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-WS-263.7307.202" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="317e3598-f202-4347-90a5-fd8800022fff" name="Changes" comment="" />
+      <created>1797512306765</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797512306765</updated>
+      <workItem from="1797512309383" duration="6166000" />
+    </task>
+    <task id="LOCAL-00001" summary="primero">
+      <option name="closed" value="true" />
+      <created>1797514780420</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1797514780421</updated>
+    </task>
+    <task id="LOCAL-00002" summary="primero">
+      <option name="closed" value="true" />
+      <created>1797514798616</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1797514798616</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="primero" />
+    <option name="LAST_COMMIT_MESSAGE" value="primero" />
+  </component>
+</project>
